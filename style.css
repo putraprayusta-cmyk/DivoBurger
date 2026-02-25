@@ -1,0 +1,163 @@
+.navbar {
+    background-color: #111;
+}
+
+.banner-burger {
+    height: 100vh;
+    background: 
+        linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+        url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+
+.promo-section {
+  background-color: #0f0f0f;
+}
+
+.promo-card {
+  background-color: #1a1a1a;
+  border: 1px solid #d4af37;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.promo-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(212, 175, 55, 0.3);
+}
+
+.btn-gold {
+  background-color: #d4af37;
+  color: black;
+  border: none;
+}
+
+.btn-gold:hover {
+  background-color: #b8962e;
+  color: white;
+}
+
+
+.banner-burger span {
+  color: rgb(114, 2, 114);
+  letter-spacing: 3px;
+}
+
+.btn-gold {
+  background-color: rgb(114, 2, 114);
+  color: black;
+  border: none;
+  padding: 10px 25px;
+}
+
+.btn-gold:hover {
+  background-color: #b8962e;
+  color: white;
+}
+
+.icon-service{
+    width: 90px;
+    height: 90px;
+    border: solid #fff 2px;
+    border-radius: 50%;
+    color: #ffff;
+}
+
+.main-color {
+    background-color: #111;
+}
+
+.menu-section {
+  background-color: #111;
+}
+
+.btn-gold {
+  background-color: #d4af37;
+  color: black;
+  border: none;
+}
+
+.btn-gold:hover {
+  background-color: #b8962e;
+  color: white;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+
+.testimony {
+    background-color:rgb(114, 2, 114) !important;
+}
+
+.testimony-card {
+    background: rgba(225, 225, 225, 0.07) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 16px;
+    padding: 28px;
+    transition: .3s;
+    height: 100%;
+}
+
+.testimony-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255, 255, 255, 0.13);
+    border-color: rgba(225, 225, 225, 0.3);
+}
+
+.testimony-card .quote-icon {
+    font-size: 2rem;
+    color: rgba(225, 225, 225, 0.3);
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.testimony-card h5 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.testimony-card .author {
+    font-size: 0.8rem;
+    color: rgba(225, 225, 225, 0.55);
+    margin-bottom: 12px;
+}
+
+.testimony-card p {
+    font-size: 0.88rem;
+    color: rgba(225, 225, 225, 0.08);
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.testimony-card .stars {
+    color: #FFC107;
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+}
+
+.footer {
+    background-color: #595959;
+}
+
+.footer .social-icon {
+    font-size: 1.6rem;
+    color: #fff;
+    transition: .3s;
+}
+
+.footer .social-icon:hover {
+    color: #FFC107;
+}
